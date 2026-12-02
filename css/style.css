@@ -167,6 +167,41 @@ section p + p {
     color: var(--accent);
 }
 
+/* ---------- Timeline ---------- */
+.timeline {
+    list-style: none;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 24px;
+    padding: 16px 0;
+}
+
+.timeline-item .period {
+    font-size: 13px;
+    color: var(--muted);
+    padding-top: 6px;
+}
+
+.timeline-item h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.timeline-item .place {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--accent);
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
 /* ---------- Tools ---------- */
 .tool-list {
     list-style: none;
@@ -216,7 +251,9 @@ section p + p {
         padding: 56px 0 48px;
     }
 
-    .work-item {
+    .work-item,
+    .timeline-item {
         grid-template-columns: 1fr;
+        gap: 4px;
     }
 }

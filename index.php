@@ -20,6 +20,12 @@ $projects = [
     ],
 ];
 
+$nowItems = [
+    'Building the main menu and deploy system for Last Breaths',
+    'Modelling new props in Blender',
+    'Working on the chat system for Gradnet with my team',
+];
+
 $tools = ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Luau', 'Roblox Studio', 'Blender', 'XAMPP', 'Git'];
 
 include 'includes/header.php';
@@ -29,6 +35,16 @@ include 'includes/header.php';
     <h1>Halit<br><em>Momunjan</em></h1>
     <p>Student developer. I build websites with PHP and games in Roblox, and I like knowing how things work under the hood.</p>
 </div>
+
+<section id="now">
+    <span class="label">now</span>
+    <ul class="now-list">
+        <?php foreach ($nowItems as $item): ?>
+            <li><?= htmlspecialchars($item) ?></li>
+        <?php endforeach; ?>
+    </ul>
+    <p class="updated">last updated <?= date('F Y') ?></p>
+</section>
 
 <section id="about">
     <span class="label">about</span>

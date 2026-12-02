@@ -110,6 +110,22 @@ section p + p {
     margin-top: 16px;
 }
 
+/* ---------- Now ---------- */
+.now-list {
+    list-style: none;
+}
+
+.now-list li::before {
+    content: '→ ';
+    color: var(--accent);
+}
+
+.updated {
+    margin-top: 16px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
 /* ---------- Work list ---------- */
 .work-list {
     list-style: none;

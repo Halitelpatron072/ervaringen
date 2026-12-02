@@ -211,6 +211,11 @@ section p + p {
 }
 
 /* ---------- Contact ---------- */
+.contact-text {
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
 .contact-list {
     list-style: none;
     display: flex;

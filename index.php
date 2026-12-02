@@ -1,0 +1,66 @@
+<?php
+$pageTitle = 'Halit Momunjan';
+
+// Change this to your real email address
+$email = 'your@email.com';
+
+$projects = [
+    [
+        'title' => 'Gradnet',
+        'year'  => '2025',
+        'text'  => 'An alumni platform built with Development Team \'25. I worked on the group chat and direct messaging system, plus the about and home pages.',
+        'tags'  => 'php · mysql · pdo · css',
+    ],
+    [
+        'title' => 'Last Breaths',
+        'year'  => '2026',
+        'text'  => 'A Roblox game by Zero Line Studios. Maps like Kolvuta, Eskikoy and Cinder Island, each with its own risk level. I build the props myself in Blender.',
+        'tags'  => 'roblox studio · luau · blender',
+    ],
+];
+
+$tools = ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Luau', 'Roblox Studio', 'Blender', 'XAMPP', 'Git'];
+
+include 'includes/header.php';
+?>
+
+<div class="intro">
+    <h1>Halit<br><em>Momunjan</em></h1>
+    <p>Student developer. I build websites with PHP and games in Roblox, and I like knowing how things work under the hood.</p>
+</div>
+
+<section id="about">
+    <span class="label">about</span>
+    <p>I'm a student who learns best by building. Most of my time goes into web projects with my team and a game I'm making on the side.</p>
+    <p>I like simple code that does one thing well, and I'd rather understand a tool than just use it.</p>
+</section>
+
+<section id="work">
+    <span class="label">work</span>
+    <ul class="work-list">
+        <?php foreach ($projects as $project): ?>
+            <li class="work-item">
+                <h3><?= htmlspecialchars($project['title']) ?></h3>
+                <span class="year"><?= htmlspecialchars($project['year']) ?></span>
+                <p><?= htmlspecialchars($project['text']) ?></p>
+                <span class="tags"><?= htmlspecialchars($project['tags']) ?></span>
+            </li>
+        <?php endforeach; ?>
+    </ul>
+</section>
+
+<section id="tools">
+    <span class="label">tools</span>
+    <ul class="tool-list">
+        <?php foreach ($tools as $tool): ?>
+            <li><?= htmlspecialchars($tool) ?></li>
+        <?php endforeach; ?>
+    </ul>
+</section>
+
+<section id="contact">
+    <span class="label">contact</span>
+    <a class="contact-link" href="mailto:<?= htmlspecialchars($email) ?>">say hi &rarr;</a>
+</section>
+
+<?php include 'includes/footer.php'; ?>

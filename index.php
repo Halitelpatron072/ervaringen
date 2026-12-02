@@ -3,7 +3,7 @@ $pageTitle = 'Halit Momunjan';
 
 // Contact email
 $email = 'halitmomunjan533@gmail.com';
-$github = 'Elpatron072';
+$github = 'Halitelpatron072';
 
 $projects = [
     [

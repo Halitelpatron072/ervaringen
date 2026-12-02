@@ -3,6 +3,7 @@ $pageTitle = 'Halit Momunjan';
 
 // Change this to your real email address
 $email = 'your@email.com';
+$github = 'Elpatron072';
 
 $projects = [
     [
@@ -60,7 +61,10 @@ include 'includes/header.php';
 
 <section id="contact">
     <span class="label">contact</span>
-    <a class="contact-link" href="mailto:<?= htmlspecialchars($email) ?>">say hi &rarr;</a>
+    <ul class="contact-list">
+        <li><a class="contact-link" href="mailto:<?= htmlspecialchars($email) ?>">say hi &rarr;</a></li>
+        <li><a class="contact-link" href="https://github.com/<?= htmlspecialchars($github) ?>" target="_blank" rel="noopener">github &rarr;</a></li>
+    </ul>
 </section>
 
 <?php include 'includes/footer.php'; ?>

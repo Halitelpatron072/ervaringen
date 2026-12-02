@@ -160,6 +160,13 @@ section p + p {
 }
 
 /* ---------- Contact ---------- */
+.contact-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 40px;
+}
+
 .contact-link {
     font-family: var(--serif);
     font-size: clamp(28px, 6vw, 44px);

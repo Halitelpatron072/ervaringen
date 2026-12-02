@@ -1,0 +1,199 @@
+/* ---------- Base ---------- */
+:root {
+    --paper: #f4f1ea;
+    --ink: #161616;
+    --muted: #6d6a63;
+    --line: #d9d4c8;
+    --accent: #e0491b;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --mono: 'IBM Plex Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+a {
+    color: inherit;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--paper);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 0;
+}
+
+.logo {
+    font-family: var(--serif);
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.site-header nav a {
+    margin-left: 24px;
+    text-decoration: none;
+    color: var(--muted);
+}
+
+.site-header nav a:hover {
+    color: var(--accent);
+}
+
+/* ---------- Intro ---------- */
+.intro {
+    padding: 96px 0 80px;
+}
+
+.intro h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 10vw, 88px);
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+.intro h1 em {
+    color: var(--accent);
+}
+
+.intro p {
+    margin-top: 28px;
+    max-width: 480px;
+    color: var(--muted);
+}
+
+/* ---------- Sections ---------- */
+section {
+    border-top: 1px solid var(--line);
+    padding: 56px 0;
+}
+
+.label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+.label::before {
+    content: '/ ';
+    color: var(--accent);
+}
+
+section p + p {
+    margin-top: 16px;
+}
+
+/* ---------- Work list ---------- */
+.work-list {
+    list-style: none;
+}
+
+.work-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 24px;
+    padding: 20px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.work-item:last-child {
+    border-bottom: none;
+}
+
+.work-item h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+.work-item .year {
+    color: var(--muted);
+    font-size: 13px;
+    align-self: center;
+}
+
+.work-item p {
+    grid-column: 1 / -1;
+    color: var(--muted);
+}
+
+.work-item .tags {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    color: var(--accent);
+}
+
+/* ---------- Tools ---------- */
+.tool-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+/* ---------- Contact ---------- */
+.contact-link {
+    font-family: var(--serif);
+    font-size: clamp(28px, 6vw, 44px);
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+}
+
+.contact-link:hover {
+    color: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: 1px solid var(--line);
+    padding: 32px 0 48px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 520px) {
+    .site-header nav a {
+        margin-left: 14px;
+    }
+
+    .intro {
+        padding: 56px 0 48px;
+    }
+
+    .work-item {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,8 +1,8 @@
 <?php
 $pageTitle = 'Halit Momunjan';
 
-// Change this to your real email address
-$email = 'your@email.com';
+// Contact email
+$email = 'halitmomunjan533@gmail.com';
 $github = 'Elpatron072';
 
 $projects = [

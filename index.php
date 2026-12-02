@@ -26,6 +26,27 @@ $nowItems = [
     'Working on the chat system for Gradnet with my team',
 ];
 
+$experiences = [
+    [
+        'period' => '2026 — now',
+        'role'   => 'Game developer',
+        'place'  => 'Zero Line Studios',
+        'text'   => 'Making Last Breaths in Roblox Studio: maps, gameplay systems and 3D props.',
+    ],
+    [
+        'period' => '2025',
+        'role'   => 'Web developer',
+        'place'  => 'Development Team \'25',
+        'text'   => 'Built the chat and messaging system for Gradnet, an alumni platform.',
+    ],
+    [
+        'period' => 'school',
+        'role'   => 'Student',
+        'place'  => 'Software development',
+        'text'   => 'Learning web development through projects: PHP, databases, HTML and CSS.',
+    ],
+];
+
 $tools = ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Luau', 'Roblox Studio', 'Blender', 'XAMPP', 'Git'];
 
 include 'includes/header.php';
@@ -64,6 +85,21 @@ include 'includes/header.php';
             </li>
         <?php endforeach; ?>
     </ul>
+</section>
+
+<section id="experience">
+    <span class="label">experience</span>
+    <ol class="timeline">
+        <?php foreach ($experiences as $experience): ?>
+            <li class="timeline-item">
+                <span class="period"><?= htmlspecialchars($experience['period']) ?></span>
+                <div>
+                    <h3><?= htmlspecialchars($experience['role']) ?> <span class="place">@ <?= htmlspecialchars($experience['place']) ?></span></h3>
+                    <p><?= htmlspecialchars($experience['text']) ?></p>
+                </div>
+            </li>
+        <?php endforeach; ?>
+    </ol>
 </section>
 
 <section id="tools">

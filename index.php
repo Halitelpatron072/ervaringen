@@ -18,6 +18,12 @@ $projects = [
         'text'  => 'A Roblox game by Zero Line Studios. Maps like Kolvuta, Eskikoy and Cinder Island, each with its own risk level. I build the props myself in Blender.',
         'tags'  => 'roblox studio · luau · blender',
     ],
+    [
+        'title' => 'Rijschool Fam',
+        'year'  => '2026',
+        'text'  => 'A website for a driving school, built as a school project.',
+        'tags'  => 'php · html · css',
+    ],
 ];
 
 $nowItems = [
@@ -113,6 +119,7 @@ include 'includes/header.php';
 
 <section id="contact">
     <span class="label">contact</span>
+    <p class="contact-text">Want to work together or just talk code? Reach out.</p>
     <ul class="contact-list">
         <li><a class="contact-link" href="mailto:<?= htmlspecialchars($email) ?>">say hi &rarr;</a></li>
         <li><a class="contact-link" href="https://github.com/<?= htmlspecialchars($github) ?>" target="_blank" rel="noopener">github &rarr;</a></li>

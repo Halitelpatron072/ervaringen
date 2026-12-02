@@ -17,8 +17,10 @@ $pageTitle = $pageTitle ?? 'Halit Momunjan';
     <header class="site-header">
         <a href="index.php" class="logo">hm.</a>
         <nav>
+            <a href="#now">now</a>
             <a href="#about">about</a>
             <a href="#work">work</a>
+            <a href="#experience">experience</a>
             <a href="#contact">contact</a>
         </nav>
     </header>
